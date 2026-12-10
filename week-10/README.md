@@ -1,0 +1,2 @@
+Week 10
+Using OIDC is much safer as Github Actions may only use temporary keys, as opposed to creating permanent Github Access Keys. This is much safer, as the compromise of a permananent access key can have large security pitfalls, and require massive overhaul to change.
