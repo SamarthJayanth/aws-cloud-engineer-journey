@@ -17,5 +17,5 @@ jobs:
         docker build -t property-api .
         docker tag property-api:latest 798474696443.dkr.ecr.us-east-1.amazonaws.com/property-api:latest
         docker push 798474696443.dkr.ecr.us-east-1.amazonaws.com/property-api:latest
-        - run: aws ecs update-service --cluster training-cluster --service property-api-service
+    - run: aws ecs update-service --cluster training-cluster --service property-api-service
         --force-new-deployment
